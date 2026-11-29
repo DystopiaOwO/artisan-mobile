@@ -66,7 +66,7 @@ public class LocalDeviceProfileImporterTest {
     private static String profileJson(String id) {
         return "{"
                 + "\"schemaVersion\":1,"
-                + "\"id\":\"" + id + "\"," 
+                + "\"id\":\"" + id + "\","
                 + "\"displayName\":\"Sample Roaster\","
                 + "\"transport\":{\"kind\":\"BLUETOOTH_CLASSIC_SPP\",\"serviceUuid\":\"" + SPP_UUID + "\"},"
                 + "\"protocol\":{\"kind\":\"MODBUS_RTU\",\"responseTimeoutMs\":400},"
