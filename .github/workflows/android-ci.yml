@@ -3,6 +3,7 @@ name: Android CI
 on:
   push:
     branches:
+      - main
       - 'codex/art-*'
   pull_request:
     branches:
