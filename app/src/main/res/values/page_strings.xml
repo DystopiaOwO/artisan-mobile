@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_back_home">返回主選單</string>
+    <string name="ui_more_actions">更多烘焙操作</string>
+    <string name="ui_bean_hint">例如：衣索比亞 Guji</string>
+    <string name="ui_export_folder">選擇儲存位置</string>
+    <string name="ui_export_folder_detail">Google Drive 或其他文件資料夾</string>
+    <string name="ui_export_no_samples">目前沒有溫度樣本；記錄到溫度資料後即可匯出 .alog。</string>
+    <string name="ui_duration">烘焙時長</string>
+    <string name="ui_event_count">%1$d 個事件</string>
+</resources>

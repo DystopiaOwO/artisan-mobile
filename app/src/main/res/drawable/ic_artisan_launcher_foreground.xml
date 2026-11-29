@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/artisan_launcher_copper"
+        android:pathData="M54,16 C35,16 22,31 22,52 C22,72 35,90 54,94 C73,90 86,72 86,52 C86,31 73,16 54,16 Z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M65,22 C50,33 43,44 45,56 C46,67 55,74 61,82 C65,87 64,92 59,96"
+        android:strokeColor="@color/artisan_launcher_background"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5" />
+</vector>

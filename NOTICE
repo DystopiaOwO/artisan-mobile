@@ -1,0 +1,35 @@
+Artisan Mobile
+Copyright 2026 DystopiaOwO
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Independence notice
+-------------------
+Artisan Mobile is an independently developed Android application. It is not
+affiliated with, endorsed by, or sponsored by the Artisan project
+(artisan-roaster-scope, https://github.com/artisan-roaster-scope/artisan) or by
+OLOMO. "Artisan", "OLOMO" and related names belong to their respective owners
+and are used here only to describe file-format and device compatibility.
+
+File format
+-----------
+The .alog export is written to be compatible with the Artisan 3.2.1 profile
+file format, based on observed public file behavior and field names. This
+repository does not contain, port, or translate any Artisan source code.
+
+Device protocol
+---------------
+OLOMO communication parameters were derived from the owner's own device and
+vendor-supplied setup material. The original vendor documents and settings
+files are not included in this repository.
+
+Build and test tooling
+----------------------
+- Gradle Wrapper (gradlew, gradlew.bat, gradle/wrapper/gradle-wrapper.jar):
+  Apache License 2.0, Copyright Gradle, Inc. and original authors.
+- Test-only dependencies (not shipped in the app):
+  - JUnit 4 (junit:junit): Eclipse Public License 1.0
+  - Hamcrest (org.hamcrest:hamcrest-core): BSD 3-Clause License
+- Runtime dependencies (AndroidX, Jetpack Compose, Material3, Kotlin standard
+  library, kotlinx-coroutines, JetBrains annotations, Guava listenablefuture)
+  are licensed under the Apache License 2.0 by their respective authors.

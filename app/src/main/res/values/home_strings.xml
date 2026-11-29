@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_studio">行動烘焙工作室</string>
+    <string name="home_settings">設定檔與顯示設定</string>
+    <string name="home_workspace">烘焙工作台</string>
+    <string name="home_headline">下一鍋，\n從這裡開始。</string>
+    <string name="home_start">開始烘焙</string>
+    <string name="home_resume">繼續烘焙</string>
+    <string name="home_live">烘焙進行中</string>
+    <string name="home_recording">返回工作區查看溫度與記錄事件</string>
+    <string name="home_previous_complete">上一鍋已完成</string>
+    <string name="home_tools">工作室</string>
+    <string name="home_device">設備監控</string>
+    <string name="home_no_device">尚未選擇設備</string>
+    <string name="home_history">烘焙紀錄</string>
+    <string name="home_history_detail">回顧曲線與事件</string>
+    <string name="home_connected">設備已連線</string>
+    <string name="home_connecting">設備連線中</string>
+    <string name="home_connection_error">設備連線錯誤</string>
+    <string name="home_disconnected">設備未連線</string>
+    <string name="home_profile">設定檔 · %1$s</string>
+</resources>
